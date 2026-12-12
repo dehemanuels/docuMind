@@ -9,5 +9,8 @@
 ## Included
 Sign in / sign up / password reset, dashboard with live stats, document library (search, filter, sort, grid and list), upload modal with validation, download and delete, live status updates.
 
+## AI Assistant
+Needs the `documind-api` service running (`VITE_API_URL`). Pick documents or leave empty to search all ready documents; answers show numbered citations and open the cited page.
+
 ## Not built yet (shown as "Soon" in the sidebar)
-AI assistant and chat, search page, folders, sharing, organization and member management, AI settings, analytics, platform admin, onboarding wizard, mobile-specific layouts.
+Search page, folders, sharing, organization and member management, AI settings, analytics, platform admin, onboarding wizard, mobile-specific layouts.
