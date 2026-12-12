@@ -21,4 +21,4 @@ function Gate() {
     </Routes>
   );
 }
-export default function App() { return <AuthProvider><BrowserRouter><Gate /></BrowserRouter></AuthProvider>; }
+export default function App() { return <AuthProvider><BrowserRouter><Gate /></BrowserRouter></AuthProvider>; } 
