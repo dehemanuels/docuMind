@@ -5,6 +5,7 @@ import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
 import Library from './pages/Library';
 import Assistant from './pages/Assistant';
+import AiSettings from './pages/AiSettings';
 
 function Gate() {
   const { session, loading } = useAuth();
@@ -17,6 +18,7 @@ function Gate() {
         <Route path="documents" element={<Library />} />
         <Route path="assistant" element={<Assistant />} />
         <Route path="*" element={<Navigate to="/" replace />} />
+        <Route path="ai-settings" element={<AiSettings />} />
       </Route>
     </Routes>
   );
