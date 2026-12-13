@@ -15,6 +15,7 @@ export default function Layout() {
         <NavLink to="/" end className={link}>Dashboard</NavLink>
         <NavLink to="/documents" className={link}>My Documents</NavLink>
         <NavLink to="/assistant" className={link}>AI Assistant</NavLink>
+        <NavLink to="/ai-settings" className={link}>AI Settings</NavLink>
         {soon.map((s) => <div key={s} className="flex justify-between px-3 py-2.5 text-sm text-slate-400">{s}<span className="text-xs">Soon</span></div>)}
       </aside>
       <div className="flex min-w-0 flex-1 flex-col">
